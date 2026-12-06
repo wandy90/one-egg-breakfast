@@ -10,7 +10,7 @@ Bounty: https://make.fun/bounty/u-mfnakmal-one-egg-one-legendary-breakfast-92906
 
 One egg. That's all we had — so we made it count.
 
-A single egg, baked shakshuka-style in the centre of a cast-iron skillet
+A single egg, baked cloud souffle tower omelette whipped from a single egg
 of rich, glossy tomato-and-pepper sauce, becomes the hero of the whole
 plate: one perfect golden yolk, just set, waiting to be broken open and
 scooped up with crusty bread. The sauce does the stretching — tomatoes,
